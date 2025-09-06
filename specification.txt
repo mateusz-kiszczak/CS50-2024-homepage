@@ -1,0 +1,32 @@
+1. HTML
+    a
+    footer
+    form
+    header
+    h1
+    h2
+    img
+    li
+    main
+    nav
+    p
+    section
+    ul
+    ...
+2. CSS
+    .header--home__overlay {
+        position: absolute;
+        z-index: 99;
+        background-color: rgba(0, 0, 0, 0.8);
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+    }
+    ... AND MUCH MORE
+
+3. BOOTSTRAP
+    Use Bootstrap's ready components, like navigation and slideshow.
+    Use Bootstrap builin classes to style html tags (components), for example buttons.
+
+4. JAVASCRIPT
